@@ -12,7 +12,7 @@
     "phase01/**",
     "phase02/**"
   ],
-  "kuberenetes": {
+  "kubernetes": {
     "managerFilePatterns": [
       "/^k8s/.+\\.yaml$/"
     ]
