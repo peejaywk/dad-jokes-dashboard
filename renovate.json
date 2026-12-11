@@ -12,6 +12,11 @@
     "phase01/**",
     "phase02/**"
   ],
+  "kuberenetes": {
+    "managerFilePatterns": [
+      "/^k8s/.+\\.yaml$/"
+    ]
+  },
   "packageRules": [
     {
       "matchManagers": [
