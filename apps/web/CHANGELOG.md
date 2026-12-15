@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/peejaywk/dad-jokes-dashboard/compare/web-v0.3.0...web-v0.3.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **web:** trust k3s pod range for real client ip ([#34](https://github.com/peejaywk/dad-jokes-dashboard/issues/34)) ([70433fc](https://github.com/peejaywk/dad-jokes-dashboard/commit/70433fcb5fd178fb295ecf1ebf4dbb6a63d398b4))
+
 ## [0.3.0](https://github.com/peejaywk/dad-jokes-dashboard/compare/web-v0.2.0...web-v0.3.0) (2026-11-26)
 
 
