@@ -14,4 +14,4 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/peejaywk/dad-jokes-web:0.3.0
+          image: ghcr.io/peejaywk/dad-jokes-web:0.3.1

@@ -17,7 +17,7 @@ services:
       start_interval: 5s
 
   web:
-    image: ghcr.io/peejaywk/dad-jokes-web:0.3.0
+    image: ghcr.io/peejaywk/dad-jokes-web:0.3.1
     restart: unless-stopped
     depends_on:
       backend:
