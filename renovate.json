@@ -45,6 +45,12 @@
       ],
       "groupName": "python",
       "semanticCommitType": "fix"
+    },
+    {
+      "matchFileNames": [
+        "k8s/production/**"
+      ],
+      "enabled": false
     }
   ]
 }

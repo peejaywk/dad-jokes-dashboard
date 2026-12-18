@@ -14,4 +14,4 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/peejaywk/dad-jokes-api:0.3.1
+          image: ghcr.io/peejaywk/dad-jokes-api
