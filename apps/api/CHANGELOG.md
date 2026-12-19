@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/peejaywk/dad-jokes-dashboard/compare/api-v0.3.1...api-v0.3.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **api:** return age_seconds on every joke response ([#38](https://github.com/peejaywk/dad-jokes-dashboard/issues/38)) ([3073661](https://github.com/peejaywk/dad-jokes-dashboard/commit/30736615ad8cfa71ebd95bf4c696a758ab44f814))
+
 ## [0.3.1](https://github.com/peejaywk/dad-jokes-dashboard/compare/api-v0.3.0...api-v0.3.1) (2026-11-26)
 
 
