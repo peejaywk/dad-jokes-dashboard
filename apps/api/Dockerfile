@@ -1,8 +1,5 @@
 FROM python:3.15-alpine AS builder
 
-# Pull the latest security fixes into the image
-RUN apk upgrade --no-cache
-
 COPY --from=ghcr.io/astral-sh/uv:0.13.10 /uv /uvx /bin/
 
 # Change the working directory to the `app` directory
@@ -22,6 +19,9 @@ RUN --mount=type=cache,target=/root/.cache/uv \
   uv sync --locked --no-editable --no-dev
 
 FROM python:3.15-alpine
+
+# Pull the latest security fixes into the image
+RUN apk upgrade --no-cache
 
 # Create a non-root user and group with specific IDs
 RUN addgroup -S -g 1000 app && adduser -S -u 1000 -G app app
