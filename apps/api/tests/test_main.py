@@ -39,7 +39,7 @@ def test_joke_live_then_cache(client):
     use_upstream(upstream_ok)
     first = client.get("/joke").json()
     second = client.get("/joke").json()
-    assert first == {"joke": JOKE, "source": "live"}
+    assert first == {"joke": JOKE, "source": "live", "age_seconds": 0}
     assert second["source"] == "cache"
 
 
