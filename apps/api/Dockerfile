@@ -1,5 +1,8 @@
 FROM python:3.15-alpine AS builder
 
+# Pull the latest security fixes into the image
+RUN apk upgrade --no-cache
+
 COPY --from=ghcr.io/astral-sh/uv:0.13.10 /uv /uvx /bin/
 
 # Change the working directory to the `app` directory
