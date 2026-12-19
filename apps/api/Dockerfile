@@ -20,6 +20,9 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 
 FROM python:3.15-alpine
 
+# Pull the latest security fixes into the image
+RUN apk upgrade --no-cache
+
 # Create a non-root user and group with specific IDs
 RUN addgroup -S -g 1000 app && adduser -S -u 1000 -G app app
 

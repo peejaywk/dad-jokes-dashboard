@@ -68,12 +68,12 @@ async def joke():
         response.raise_for_status()  # treat 4xx/5xx as an error
         cache["joke"] = response.json()["joke"]
         cache["fetched_at"] = time.monotonic()
-        return {"joke": cache["joke"], "source": "live"}
+        return {"joke": cache["joke"], "source": "live", "age_seconds": 0}
 
     # Upstream failed. Serve the old joke if we have one, else 503
     except (httpx.HTTPError, ValueError, KeyError):
         if cache["joke"]:
-            return {"joke": cache["joke"], "source": "stale"}
+            return {"joke": cache["joke"], "source": "stale", "age_seconds": int(age)}
         raise HTTPException(
             status_code=503, detail="Joke API unavailable, nothing cached yet"
         )
