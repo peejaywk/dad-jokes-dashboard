@@ -1,0 +1,4 @@
+creation_rules:
+  - path_regex: k8s/.*secret.*\.yaml$
+    encrypted_regex: ^(data|stringData)$
+    age: age12ccuxm0z8n9zfqls0d64eewurc8shvfulh29eu4a6u76754tdqtsufslek
